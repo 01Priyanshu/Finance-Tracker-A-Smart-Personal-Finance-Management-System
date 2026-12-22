@@ -1,0 +1,51 @@
+{
+  "dataset_rows": 992500,
+  "dataset_type": "Validated synthetic financial records",
+  "repeats": 7,
+  "methodology": "Same preloaded data, warm-up, median execution and result materialization latency.",
+  "pandas_load_seconds": 0.1219,
+  "warehouse_load_seconds": 0.4928,
+  "verified_workloads": 5,
+  "results": [
+    {
+      "workload": "cash_flow_summary",
+      "verified": true,
+      "pandas_median_ms": 11.149,
+      "duckdb_median_ms": 4.2784,
+      "speedup": 2.61,
+      "latency_reduction_pct": 61.63
+    },
+    {
+      "workload": "monthly_cash_flow",
+      "verified": true,
+      "pandas_median_ms": 642.5906,
+      "duckdb_median_ms": 16.2441,
+      "speedup": 39.56,
+      "latency_reduction_pct": 97.47
+    },
+    {
+      "workload": "category_expenses",
+      "verified": true,
+      "pandas_median_ms": 100.923,
+      "duckdb_median_ms": 6.2862,
+      "speedup": 16.05,
+      "latency_reduction_pct": 93.77
+    },
+    {
+      "workload": "top_spending_accounts",
+      "verified": true,
+      "pandas_median_ms": 93.6802,
+      "duckdb_median_ms": 10.047,
+      "speedup": 9.32,
+      "latency_reduction_pct": 89.28
+    },
+    {
+      "workload": "large_transaction_analysis",
+      "verified": true,
+      "pandas_median_ms": 21.8622,
+      "duckdb_median_ms": 5.4257,
+      "speedup": 4.03,
+      "latency_reduction_pct": 75.18
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "platform": "LedgerLens V2",
+  "environment": "Local synthetic demonstration",
+  "concurrent_workers": 200,
+  "requests_per_worker": 8,
+  "workload_count": 8,
+  "total_requests": 1600,
+  "successful_requests": 1600,
+  "failed_requests": 0,
+  "success_rate_pct": 100.0,
+  "total_runtime_seconds": 12.8544,
+  "requests_per_second": 124.47,
+  "successful_requests_per_second": 124.47,
+  "status_counts": {
+    "200": 1600
+  },
+  "successful_request_latency": {
+    "mean_ms": 1298.437,
+    "median_ms": 853.89,
+    "p95_ms": 3865.729,
+    "p99_ms": 5966.539,
+    "maximum_ms": 10740.186
+  },
+  "per_endpoint": {
+    "/api/anomalies": {
+      "requests": 200,
+      "successful": 200,
+      "success_rate_pct": 100.0,
+      "mean_ms": 1242.563,
+      "median_ms": 739.644,
+      "p95_ms": 4153.144,
+      "p99_ms": 5281.968,
+      "maximum_ms": 6154.943
+    },
+    "/api/budgets": {
+      "requests": 200,
+      "successful": 200,
+      "success_rate_pct": 100.0,
+      "mean_ms": 1244.608,
+      "median_ms": 793.552,
+      "p95_ms": 3503.279,
+      "p99_ms": 5259.918,
+      "maximum_ms": 6302.519
+    },
+    "/api/cash-flow": {
+      "requests": 200,
+      "successful": 200,
+      "success_rate_pct": 100.0,
+      "mean_ms": 1388.368,
+      "median_ms": 857.824,
+      "p95_ms": 4065.574,
+      "p99_ms": 5931.168,
+      "maximum_ms": 10740.186
+    },
+    "/api/categories": {
+      "requests": 200,
+      "successful": 200,
+      "success_rate_pct": 100.0,
+      "mean_ms": 1299.975,
+      "median_ms": 822.825,
+      "p95_ms": 4040.662,
+      "p99_ms": 6603.011,
+      "maximum_ms": 10082.065
+    },
+    "/api/classify": {
+      "requests": 200,
+      "successful": 200,
+      "success_rate_pct": 100.0,
+      "mean_ms": 1349.546,
+      "median_ms": 826.197,
+      "p95_ms": 4551.48,
+      "p99_ms": 7358.449,
+      "maximum_ms": 7843.024
+    },
+    "/api/overview": {
+      "requests": 200,
+      "successful": 200,
+      "success_rate_pct": 100.0,
+      "mean_ms": 1303.768,
+      "median_ms": 941.268,
+      "p95_ms": 3867.817,
+      "p99_ms": 5890.575,
+      "maximum_ms": 7427.209
+    },
+    "/api/reconciliation": {
+      "requests": 200,
+      "successful": 200,
+      "success_rate_pct": 100.0,
+      "mean_ms": 1271.878,
+      "median_ms": 807.967,
+      "p95_ms": 3608.95,
+      "p99_ms": 4973.914,
+      "maximum_ms": 5541.304
+    },
+    "/api/transactions": {
+      "requests": 200,
+      "successful": 200,
+      "success_rate_pct": 100.0,
+      "mean_ms": 1286.79,
+      "median_ms": 984.564,
+      "p95_ms": 3542.488,
+      "p99_ms": 5735.339,
+      "maximum_ms": 6956.444
+    }
+  }
+}

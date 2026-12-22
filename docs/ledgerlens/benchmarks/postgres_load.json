@@ -1,0 +1,13 @@
+{
+  "database": "PostgreSQL",
+  "dataset_type": "Synthetic financial records",
+  "rows_loaded": 992500,
+  "expected_rows": 992500,
+  "net_amount_cents": 11646044928,
+  "expected_net_amount_cents": 11646044928,
+  "count_verified": true,
+  "balance_verified": true,
+  "batch_size": 50000,
+  "load_seconds": 5.5665,
+  "rows_per_second": 178297.31
+}

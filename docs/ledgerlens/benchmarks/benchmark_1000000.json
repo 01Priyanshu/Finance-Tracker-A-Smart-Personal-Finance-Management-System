@@ -1,0 +1,46 @@
+{
+  "dataset_type": "Synthetic financial transactions",
+  "source_rows": 1000000,
+  "raw_rows": 1002500,
+  "accounts_generated": 10000,
+  "generation_seconds": 0.5834,
+  "read_seconds": 0.0728,
+  "validation_seconds": 0.7358,
+  "reconciliation_seconds": 0.0454,
+  "write_seconds": 0.3656,
+  "total_etl_seconds": 1.2195,
+  "etl_rows_per_second": 822040.42,
+  "raw_file_size_mib": 18.07,
+  "data_quality": {
+    "total_rows": 1002500,
+    "accepted_rows": 992500,
+    "rejected_rows": 10000,
+    "acceptance_rate": 99.0025,
+    "rule_counts": {
+      "conflicting_transaction_id": 0,
+      "duplicate_transaction": 2500,
+      "invalid_identifier": 0,
+      "invalid_currency": 2500,
+      "invalid_amount": 2500,
+      "invalid_transaction_type": 0,
+      "invalid_amount_direction": 2500,
+      "invalid_timestamp": 0,
+      "missing_metadata": 0
+    }
+  },
+  "defect_detection": {
+    "injected_defects": 10000,
+    "true_positives": 10000,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "precision": 1.0,
+    "recall": 1.0
+  },
+  "reconciliation": {
+    "clean_accounts_reconciled": 10000,
+    "clean_total_accounts": 10000,
+    "processed_accounts_reconciled": 4751,
+    "accounts_with_discrepancies": 5249,
+    "absolute_difference_cents": 329920643
+  }
+}
