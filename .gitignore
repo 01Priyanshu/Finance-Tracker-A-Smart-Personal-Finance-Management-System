@@ -12,3 +12,14 @@ node_modules
 
 # Ignore backend .env file
 /backend/.env
+@'
+
+# Finance Tracker V2
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.coverage
+data/finance_v2/
+reports/finance_v2/
+'@ | Add-Content .gitignore
