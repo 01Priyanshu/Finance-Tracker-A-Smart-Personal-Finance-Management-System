@@ -101,9 +101,7 @@ def test_moving_average_forecast(weekly):
         "moving_average",
     )
 
-    expected = int(
-        round(series.iloc[-4:].mean())
-    )
+    expected = round(series.iloc[-4:].mean())
 
     assert prediction == expected
 

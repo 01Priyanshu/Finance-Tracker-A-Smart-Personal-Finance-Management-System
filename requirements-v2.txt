@@ -5,6 +5,9 @@ duckdb
 psycopg[binary]
 scikit-learn
 joblib
+fastapi
+uvicorn
+httpx
 pytest
 pytest-cov
 ruff

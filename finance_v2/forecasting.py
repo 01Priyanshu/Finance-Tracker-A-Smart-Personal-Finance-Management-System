@@ -187,7 +187,7 @@ def forecast_one_week(
 
     return max(
         0,
-        int(round(prediction)),
+        round(prediction),
     )
 
 
