@@ -1,0 +1,81 @@
+{
+  "dataset_type": "Synthetic financial transactions",
+  "source_transactions": 992500,
+  "forecasting": {
+    "historical_weeks": 156,
+    "training_weeks": 78,
+    "validation_weeks": 26,
+    "test_weeks": 52,
+    "selected_method": "ridge",
+    "selection_metric": "Validation combined WAPE",
+    "validation_metrics": {
+      "naive": {
+        "forecast_weeks": 26,
+        "income_mae_dollars": 136023.05,
+        "expense_mae_dollars": 40173.24,
+        "net_cash_flow_mae_dollars": 146455.07,
+        "combined_wape_pct": 5.9187
+      },
+      "moving_average": {
+        "forecast_weeks": 26,
+        "income_mae_dollars": 96662.04,
+        "expense_mae_dollars": 27362.97,
+        "net_cash_flow_mae_dollars": 91805.12,
+        "combined_wape_pct": 4.1662
+      },
+      "ridge": {
+        "forecast_weeks": 26,
+        "income_mae_dollars": 83170.84,
+        "expense_mae_dollars": 23808.16,
+        "net_cash_flow_mae_dollars": 84034.38,
+        "combined_wape_pct": 3.5936
+      }
+    },
+    "test_metrics": {
+      "naive": {
+        "forecast_weeks": 52,
+        "income_mae_dollars": 102155.76,
+        "expense_mae_dollars": 44979.26,
+        "net_cash_flow_mae_dollars": 93808.4,
+        "combined_wape_pct": 5.0117
+      },
+      "moving_average": {
+        "forecast_weeks": 52,
+        "income_mae_dollars": 81850.56,
+        "expense_mae_dollars": 33948.0,
+        "net_cash_flow_mae_dollars": 77451.05,
+        "combined_wape_pct": 3.9443
+      },
+      "ridge": {
+        "forecast_weeks": 52,
+        "income_mae_dollars": 95763.78,
+        "expense_mae_dollars": 31018.16,
+        "net_cash_flow_mae_dollars": 92098.78,
+        "combined_wape_pct": 4.3185
+      }
+    },
+    "selected_model_improvement_pct": 13.8316,
+    "next_week_forecast": {
+      "week_ending": "2026-01-04",
+      "method": "ridge",
+      "income_cents": 186234822,
+      "expense_cents": 110457994,
+      "net_cents": 75776828
+    }
+  },
+  "budget_analysis": {
+    "target_month": "2025-11",
+    "budget_policy": "110% of trailing three-month average synthetic expenses",
+    "account_category_combinations": 56808,
+    "accounts_analyzed": 9999,
+    "total_budget_cents": 534891568,
+    "total_actual_cents": 476796885,
+    "net_variance_cents": -58094683,
+    "over_budget_combinations": 9255,
+    "unbudgeted_combinations": 8401,
+    "accounts_with_overruns": 6276,
+    "gross_budget_overrun_cents": 135094932,
+    "unbudgeted_expense_cents": 255737237,
+    "execution_seconds": 0.1585
+  }
+}

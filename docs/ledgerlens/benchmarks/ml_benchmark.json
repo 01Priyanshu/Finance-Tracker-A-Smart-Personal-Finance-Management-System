@@ -1,0 +1,319 @@
+{
+  "dataset_type": "Simulated transaction descriptions",
+  "total_examples": 100000,
+  "training_examples": 69885,
+  "validation_examples": 14912,
+  "testing_examples": 15203,
+  "classes": 12,
+  "merchant_disjoint_split": true,
+  "training_merchant_groups": 420,
+  "testing_merchant_groups": 90,
+  "baseline": {
+    "model": "HistGradientBoosting",
+    "features": [
+      "amount_log",
+      "is_credit"
+    ],
+    "training_seconds": 2.3189,
+    "accuracy": 0.3824,
+    "macro_f1": 0.4209,
+    "weighted_f1": 0.3437
+  },
+  "text_model": {
+    "model": "TF-IDF + Logistic Regression",
+    "features": [
+      "description",
+      "amount_log",
+      "is_credit"
+    ],
+    "training_seconds": 4.5952,
+    "inference_seconds": 0.0953,
+    "inference_rows_per_second": 159587.59,
+    "accuracy": 0.8756,
+    "macro_f1": 0.8912,
+    "weighted_f1": 0.8779
+  },
+  "macro_f1_improvement_pct": 111.74,
+  "ambiguous_description_accuracy": 0.3181,
+  "manual_review_policy": {
+    "threshold": 0.3,
+    "total_transactions": 15203,
+    "automatically_classified": 13590,
+    "manual_review": 1613,
+    "coverage": 0.8939,
+    "accepted_accuracy": 0.958,
+    "validation_target_met": true,
+    "selected_threshold": 0.3
+  },
+  "per_category_metrics": {
+    "Dining": {
+      "precision": 0.8252299605781866,
+      "recall": 0.8941623160892264,
+      "f1-score": 0.8583143507972665,
+      "support": 2107.0
+    },
+    "Entertainment": {
+      "precision": 0.9438103599648815,
+      "recall": 0.8365758754863813,
+      "f1-score": 0.886963696369637,
+      "support": 1285.0
+    },
+    "Freelance": {
+      "precision": 0.9422680412371134,
+      "recall": 0.9682203389830508,
+      "f1-score": 0.955067920585162,
+      "support": 472.0
+    },
+    "Groceries": {
+      "precision": 0.9261440869959221,
+      "recall": 0.8255250403877221,
+      "f1-score": 0.8729446935724963,
+      "support": 2476.0
+    },
+    "Healthcare": {
+      "precision": 0.8779395296752519,
+      "recall": 0.8439181916038752,
+      "f1-score": 0.8605927552140505,
+      "support": 929.0
+    },
+    "Insurance": {
+      "precision": 0.6964944649446494,
+      "recall": 0.8728323699421965,
+      "f1-score": 0.7747562852744997,
+      "support": 865.0
+    },
+    "Other Income": {
+      "precision": 0.9872611464968153,
+      "recall": 0.9872611464968153,
+      "f1-score": 0.9872611464968153,
+      "support": 314.0
+    },
+    "Rent": {
+      "precision": 0.9527687296416938,
+      "recall": 0.9848484848484849,
+      "f1-score": 0.9685430463576159,
+      "support": 594.0
+    },
+    "Salary": {
+      "precision": 0.9880174291938998,
+      "recall": 0.9742212674543501,
+      "f1-score": 0.9810708491076258,
+      "support": 931.0
+    },
+    "Shopping": {
+      "precision": 0.9994459833795014,
+      "recall": 0.82,
+      "f1-score": 0.9008739076154807,
+      "support": 2200.0
+    },
+    "Transport": {
+      "precision": 0.8569238630556975,
+      "recall": 0.9089430894308943,
+      "f1-score": 0.882167280378748,
+      "support": 1845.0
+    },
+    "Utilities": {
+      "precision": 0.6848404255319149,
+      "recall": 0.869198312236287,
+      "f1-score": 0.766084046113797,
+      "support": 1185.0
+    },
+    "accuracy": 0.8756166546076433,
+    "macro avg": {
+      "precision": 0.8900953350579607,
+      "recall": 0.8988088694132736,
+      "f1-score": 0.891219998156933,
+      "support": 15203.0
+    },
+    "weighted avg": {
+      "precision": 0.8876302766966411,
+      "recall": 0.8756166546076433,
+      "f1-score": 0.8778594367477561,
+      "support": 15203.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      1884,
+      14,
+      0,
+      34,
+      0,
+      15,
+      0,
+      0,
+      0,
+      0,
+      125,
+      35
+    ],
+    [
+      77,
+      1075,
+      0,
+      21,
+      0,
+      11,
+      0,
+      0,
+      0,
+      0,
+      75,
+      26
+    ],
+    [
+      0,
+      0,
+      457,
+      0,
+      0,
+      0,
+      4,
+      0,
+      11,
+      0,
+      0,
+      0
+    ],
+    [
+      139,
+      19,
+      0,
+      2044,
+      13,
+      80,
+      0,
+      1,
+      0,
+      0,
+      54,
+      126
+    ],
+    [
+      3,
+      2,
+      0,
+      10,
+      784,
+      60,
+      0,
+      10,
+      0,
+      0,
+      0,
+      60
+    ],
+    [
+      4,
+      1,
+      0,
+      13,
+      26,
+      755,
+      0,
+      9,
+      0,
+      1,
+      2,
+      54
+    ],
+    [
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      310,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      9,
+      0,
+      0,
+      585,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      24,
+      0,
+      0,
+      0,
+      0,
+      0,
+      907,
+      0,
+      0,
+      0
+    ],
+    [
+      45,
+      8,
+      0,
+      50,
+      30,
+      85,
+      0,
+      4,
+      0,
+      1804,
+      16,
+      158
+    ],
+    [
+      115,
+      15,
+      0,
+      20,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      1677,
+      15
+    ],
+    [
+      16,
+      5,
+      0,
+      15,
+      31,
+      75,
+      0,
+      5,
+      0,
+      0,
+      8,
+      1030
+    ]
+  ],
+  "class_labels": [
+    "Dining",
+    "Entertainment",
+    "Freelance",
+    "Groceries",
+    "Healthcare",
+    "Insurance",
+    "Other Income",
+    "Rent",
+    "Salary",
+    "Shopping",
+    "Transport",
+    "Utilities"
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "dataset_type": "Synthetic financial anomaly benchmark",
+  "training_rows": 662049,
+  "test_rows": 330451,
+  "training_cutoff": "2025-01-01 00:00:00",
+  "injected_anomalies": 3000,
+  "alert_budget_pct": 2.0,
+  "training_seconds": 0.9133,
+  "combined_scoring_seconds": 2.6822,
+  "combined_scoring_rows_per_second": 123202.24,
+  "results": {
+    "global_amount_baseline": {
+      "average_precision": 0.015,
+      "roc_auc": 0.4731,
+      "precision_at_alert_budget": 0.016,
+      "recall_at_alert_budget": 0.0353,
+      "f1_at_alert_budget": 0.0221,
+      "alerts_generated": 6610,
+      "true_positives": 106,
+      "false_positives": 6504,
+      "false_negatives": 2894,
+      "scenario_performance": {
+        "high_amount": {
+          "total": 1000,
+          "detected": 86,
+          "recall": 0.086
+        },
+        "low_amount": {
+          "total": 1000,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "velocity_burst": {
+          "total": 1000,
+          "detected": 20,
+          "recall": 0.02
+        }
+      }
+    },
+    "contextual_risk_scoring": {
+      "average_precision": 0.5902,
+      "roc_auc": 0.9367,
+      "precision_at_alert_budget": 0.3113,
+      "recall_at_alert_budget": 0.686,
+      "f1_at_alert_budget": 0.4283,
+      "alerts_generated": 6610,
+      "true_positives": 2058,
+      "false_positives": 4552,
+      "false_negatives": 942,
+      "scenario_performance": {
+        "high_amount": {
+          "total": 1000,
+          "detected": 352,
+          "recall": 0.352
+        },
+        "low_amount": {
+          "total": 1000,
+          "detected": 706,
+          "recall": 0.706
+        },
+        "velocity_burst": {
+          "total": 1000,
+          "detected": 1000,
+          "recall": 1.0
+        }
+      }
+    },
+    "isolation_forest": {
+      "average_precision": 0.3684,
+      "roc_auc": 0.9323,
+      "precision_at_alert_budget": 0.298,
+      "recall_at_alert_budget": 0.6567,
+      "f1_at_alert_budget": 0.41,
+      "alerts_generated": 6610,
+      "true_positives": 1970,
+      "false_positives": 4640,
+      "false_negatives": 1030,
+      "scenario_performance": {
+        "high_amount": {
+          "total": 1000,
+          "detected": 311,
+          "recall": 0.311
+        },
+        "low_amount": {
+          "total": 1000,
+          "detected": 659,
+          "recall": 0.659
+        },
+        "velocity_burst": {
+          "total": 1000,
+          "detected": 1000,
+          "recall": 1.0
+        }
+      }
+    }
+  },
+  "contextual_ap_improvement_pct": 3834.67,
+  "isolation_ap_improvement_pct": 2356.0
+}
