@@ -1,7 +1,7 @@
 # LedgerLens V2
 
 ### Financial Intelligence, Risk Analytics & Decision Support Platform
-
+![LedgerLens Financial Intelligence Dashboard](docs/ledgerlens/overview.png)
 Developed by **Priyanshu Patra**
 
 ![Python](https://img.shields.io/badge/Python-3.12-blue)
